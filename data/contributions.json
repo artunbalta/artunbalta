@@ -2,9 +2,9 @@
   "username": "artunbalta",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total": 941,
+  "total": 942,
   "days": [
     {
       "date": "2025-11-30",
@@ -1828,22 +1828,27 @@
     },
     {
       "date": "2026-11-29",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 941,
-    "calendar_total": 941,
+    "total": 942,
+    "calendar_total": 942,
     "current_streak": {
-      "length": 134,
+      "length": 135,
       "start": "2026-07-18",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "longest_streak": {
-      "length": 134,
+      "length": 135,
       "start": "2026-07-18",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "best_day": {
       "date": "2026-11-06",
@@ -1862,8 +1867,8 @@
       "2026-08": 118,
       "2026-09": 189,
       "2026-10": 95,
-      "2026-11": 158
+      "2026-11": 159
     },
-    "days_with_activity": 185
+    "days_with_activity": 186
   }
 }
